@@ -26,3 +26,8 @@ Mañana: Parte 2 y Fase 1 OSI/IP.
 - IP: IPv4, privada 192.168.x.x, publica, gateway, DNS
 - ping -c 4 8.8.8.8: 4 recibidos, 0% perdida, 17 ms
 - Apuntes subidos, commit 03e2ccd. Repo: 10 commits, tarea 164 marcada
+## Dia 5 - DNS y cambio de usuario
+Cambie mi usuario de GitHub a BrayDev-DSO, repo intacto
+Renombre carpeta a Estudio-BrayDev-DSO y actualice remoto en Termux
+DNS: ping google.com y nslookup, puerto 53, registro A y AAAA
+Siguiente: protocolos HTTP/HTTPS, TCP y UDP

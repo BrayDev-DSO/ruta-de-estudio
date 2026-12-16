@@ -31,3 +31,8 @@ Cambie mi usuario de GitHub a BrayDev-DSO, repo intacto
 Renombre carpeta a Estudio-BrayDev-DSO y actualice remoto en Termux
 DNS: ping google.com y nslookup, puerto 53, registro A y AAAA
 Siguiente: protocolos HTTP/HTTPS, TCP y UDP
+## Dia 6 - 15 dic 2026
+- HTTP HTTPS TCP y UDP: puertos 80, 443, 554 y 53
+- Practica curl -I: HTTPS HTTP/2 200 y HTTP HTTP/1.1 200 OK
+- Fase 8: topologia de instalacion real documentada
+- Siguiente: reto Wi-Fi publico y Linux en Termux

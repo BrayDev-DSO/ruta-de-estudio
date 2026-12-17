@@ -36,3 +36,8 @@ Siguiente: protocolos HTTP/HTTPS, TCP y UDP
 - Practica curl -I: HTTPS HTTP/2 200 y HTTP HTTP/1.1 200 OK
 - Fase 8: topologia de instalacion real documentada
 - Siguiente: reto Wi-Fi publico y Linux en Termux
+## Dia 7 - 16 dic 2026
+- Reto Wi-Fi publico: HTTP 80 se lee, HTTPS 443 cifrado
+- Linux: pwd muestra la carpeta actual
+- Fase 8: guia VLAN y kit de postulacion listos
+- Siguiente: Linux en Termux, comandos basicos

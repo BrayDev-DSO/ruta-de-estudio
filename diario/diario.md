@@ -41,3 +41,7 @@ Siguiente: protocolos HTTP/HTTPS, TCP y UDP
 - Linux: pwd muestra la carpeta actual
 - Fase 8: guia VLAN y kit de postulacion listos
 - Siguiente: Linux en Termux, comandos basicos
+## Dia 8 - 17 dic 2026
+- Linux comandos basicos en Termux: pwd, ls, cd, mkdir, touch, cp, mv, cat
+- Practica en carpeta practica-linux con nota-final y respaldo
+- Siguiente: Linux Journey o Wireshark segun ruta
